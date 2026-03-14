@@ -1,0 +1,113 @@
+:root {
+    /* Định nghĩa các màu sắc sử dụng cho toàn bộ trang */
+    --primary-color: #00adb5; /* Màu chính (màu xanh dương) */
+    --accent-color: #ffde7d;  /* Màu nhấn (màu vàng) */
+    --dark-color: #222831;    /* Màu tối (được sử dụng cho các nền tối) */
+    --light-color: #f9f9f9;   /* Màu sáng (được sử dụng cho nền sáng) */
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Chọn font chữ cho toàn trang */
+    margin: 0;  /* Loại bỏ khoảng cách mặc định */
+    line-height: 1.6;  /* Đặt chiều cao dòng */
+    color: #333;  /* Màu chữ chính */
+    background-color: var(--light-color); /* Đặt nền cho body */
+}
+
+/* Header & Hero Section */
+header {
+    /* Thiết kế nền của phần đầu trang với gradient */
+    background: linear-gradient(135deg, var(--primary-color), #007d82); 
+    color: white; /* Màu chữ trắng */
+    padding: 80px 20px; /* Khoảng cách giữa các phần tử và viền */
+    text-align: center; /* Căn giữa văn bản */
+    clip-path: polygon(0 0, 100% 0, 100% 85%, 0% 100%); /* Cắt góc của header */
+}
+
+.hero-content h1 {
+    font-size: 3rem; /* Kích thước chữ lớn cho tiêu đề */
+    margin-bottom: 10px; /* Khoảng cách dưới tiêu đề */
+}
+
+/* Gallery - 3 ảnh mỗi dòng */
+.container {
+    max-width: 1100px; /* Đặt chiều rộng tối đa cho phần tử container */
+    margin: 50px auto; /* Tạo khoảng cách trên dưới và căn giữa */
+    padding: 20px; /* Khoảng cách trong của phần tử container */
+}
+
+.section-title {
+    text-align: center; /* Căn giữa tiêu đề */
+    margin-bottom: 40px; /* Khoảng cách dưới tiêu đề */
+}
+
+.gallery {
+    /* Dùng grid để tạo các cột trong gallery */
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* Chia gallery thành 3 cột đều */
+    gap: 25px; /* Khoảng cách giữa các item trong gallery */
+}
+
+.gallery-item {
+    background: white; /* Màu nền của mỗi item là trắng */
+    border-radius: 12px; /* Bo góc cho các item */
+    overflow: hidden; /* Giới hạn hình ảnh và nội dung trong khuôn hình của item */
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05); /* Đổ bóng cho các item */
+    transition: transform 0.3s ease; /* Hiệu ứng chuyển động khi hover */
+}
+
+.gallery-item:hover {
+    transform: translateY(-10px); /* Dịch chuyển item lên khi hover */
+}
+
+.gallery-item img {
+    width: 100%; /* Đảm bảo ảnh chiếm 100% chiều rộng của item */
+    height: 250px; /* Đặt chiều cao cố định cho ảnh */
+    object-fit: cover; /* Cắt ảnh sao cho phủ đầy khu vực */
+    display: block; /* Loại bỏ khoảng trắng dưới ảnh */
+}
+
+.item-info {
+    padding: 15px; /* Khoảng cách trong cho phần thông tin của item */
+    text-align: center; /* Căn giữa văn bản */
+}
+
+/* Responsive cho điện thoại */
+@media (max-width: 768px) {
+    .gallery {
+        /* Khi màn hình nhỏ hơn 768px (điện thoại), chuyển gallery thành 1 cột */
+        grid-template-columns: 1fr; 
+    }
+}
+header{
+    position: relative;
+}
+
+/* Logo góc trái */
+.logo{
+    position: absolute;
+    top: -6px;
+    left: -137px;
+    width: 414px;
+    height: 176px;
+    object-fit: contain;
+}
+
+.mieu-ta{
+   background: linear-gradient(135deg, var(--primary-color), #007d82); 
+    width: 100%;
+    height: 145x;
+    border-radius: 12px;
+
+}
+
+.noi-dung  {
+  color: #f9f9f9;
+  margin-left:  20px;
+  
+}
+
+.mieu-ta h4{
+    margin-top: -26px;
+}
+
